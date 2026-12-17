@@ -30,7 +30,7 @@ int main() {
             printf("Total attempts: %d\n", attempts);
         }
 
-    }  (guess != number);
+    } while  (guess != number);
 
     return 0;
 }
