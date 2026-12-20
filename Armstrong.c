@@ -4,7 +4,7 @@ int main() {
     int num, original, rem, sum = 0;
 
     printf("Enter a number: ");
-    scanf("%", &num);
+    scanf("%d", &num);
 
     original = num;
 
