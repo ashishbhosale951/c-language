@@ -2,7 +2,7 @@
 
 int main() {
     int arr[] = {10, 20, 30, 40, 50};
-    int n = , first;
+    int n = 5 , first;
 
     first = arr[0];
 
