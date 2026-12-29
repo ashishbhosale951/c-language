@@ -5,7 +5,7 @@ int main() {
     float bill;
 
     printf("Enter electricity units: ");
-    scanf("%", &units);
+    scanf("%d", &units);
 
     if (units <= 100)
         bill = units * 2.50;
